@@ -1,0 +1,20 @@
+{
+  "name": "assignment-ata",
+  "version": "1.0.0",
+  "description": "API Automation Testing with Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [
+    "api",
+    "testing",
+    "playwright"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "dotenv": "^17.4.2"
+  }
+}
